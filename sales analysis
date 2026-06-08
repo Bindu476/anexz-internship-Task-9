@@ -1,0 +1,55 @@
+# Superstore Sales Analysis
+
+## Project Overview
+
+This project analyzes the Sample Superstore dataset using Excel and Tableau Public to understand:
+
+* Sales Performance
+* Profitability
+* Customer Behavior
+* Product Trends
+
+## Key Findings
+
+### Least Revenue Category
+
+Office Supplies
+
+### Most Profitable Region
+
+West Region
+
+### Shipping Method with Highest Sales
+
+Standard Class
+
+### Products Driving the Business
+
+* Phones
+* Chairs
+* Storage
+* Tables
+* Binders
+
+### High Sales and High Profit Products
+
+* Phones
+* Chairs
+* Storage
+* Binders
+* Accessories
+* Copiers
+
+## Tools Used
+
+* Microsoft Excel
+* Tableau Public
+* GitHub
+
+## Dashboard Components
+
+* Revenue by Category
+* Profit by Region
+* Sales by Ship Mode
+* Top Products Analysis
+* Sales vs Profit Analysis
